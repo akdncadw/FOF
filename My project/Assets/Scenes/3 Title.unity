@@ -964,7 +964,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uD3EC\uD2B8\uD3F4\uB9AC\uC624 \uB0B4\uC6A9 \n\n\uAE30\uBCF8\uC801\uC778
     \uD3C9\uD0C0 \uACF5\uACA9 \uBAA8\uC158\uC744 \uC7A1\uC544\uBD24\uC73C\uBA70,
-    \uBE60\uB974\uACE0 \uAC15\uD55C \uB290\uB08C\uC774 \uB098\uB3C4\uB85D \uC791\uC5C5\uD588\uC2B5\uB2C8\uB2E4."
+    \uBE60\uB974\uACE0 \uAC15\uD55C \uB290\uB08C\uC774 \uB098\uB3C4\uB85D \uC791\uC5C5\uD588\uC2B5\uB2C8\uB2E4.\n\n2025\uB14411\uC6D44\uC77C~11\uC6D49\uC77C\uC81C\uC791\uC744
+    \uD588\uC2B5\uB2C8\uB2E4\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
   m_sharedMaterial: {fileID: -6189990273065726676, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
@@ -4127,7 +4128,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "\uD3EC\uD2B8\uD3F4\uB9AC\uC624 \uB0B4\uC6A9 \n\n\uC5EC\uC790 \uACA9\uD22C\uAC00\uC744
-    \uBCBD\uC744\uBFCC\uC2A4\uB294 \uC7A5\uBA74\uC744 \uC7A1\uC544\uBD24\uC2B5\uB2C8\uB2E4"
+    \uBCBD\uC744\uBFCC\uC2A4\uB294 \uC7A5\uBA74\uC744 \uC7A1\uC544\uBD24\uC2B5\uB2C8\uB2E4\n\n2025\uB144
+    10\uC6D414\uC77C~12\uC6D409\uC77C\uC81C\uC791\uD55C \uC791\uD488\uC785\uB2C8\uB2E4"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
   m_sharedMaterial: {fileID: -6189990273065726676, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
@@ -10446,7 +10448,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\uD3EC\uD2B8\uD3F4\uB9AC\uC624 \uB0B4\uC6A9 \n\n\uC774\uB3D9\uD558\uBA74\uC11C
     \uC9C0\uD615\uC9C0\uBB3C\uC744 \uD30C\uCFE0\uB974 \uB3D9\uC791\uC73C\uB85C \uB118\uC5B4\uAC00\uACE0,
-    \uB9C8\uC9C0\uB9C9\uC5D0 \uC790\uC138\uB97C \uC7A1\uB294 \uBAA8\uC158\uC744 \uC791\uC5C5\uD574\uBD24\uC2B5\uB2C8\uB2E4."
+    \uB9C8\uC9C0\uB9C9\uC5D0 \uC790\uC138\uB97C \uC7A1\uB294 \uBAA8\uC158\uC744 \uC791\uC5C5\uD574\uBD24\uC2B5\uB2C8\uB2E4.\n\n2026\uB14410\uC6D416\uC77C~12\uC6D402\uC77C
+    \uC81C\uC791\uD588\uC2B5\uB2C8\uB2E4"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
   m_sharedMaterial: {fileID: -6189990273065726676, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
@@ -13643,7 +13646,7 @@ MonoBehaviour:
   m_text: "\uD3EC\uD2B8\uD3F4\uB9AC\uC624 \uB0B4\uC6A9 \n\n\uBAB8\uC744 \uD06C\uAC8C
     \uD68C\uC804\uC2DC\uCF1C \uBC1C\uCC28\uAE30\uB97C \uB0A0\uB9AC\uACE0, \uC0C1\uB300\uBC29\uC744
     \uBB34\uB825\uD654\uC2DC\uD0A4\uB824\uB294 \uC758\uB3C4\uB85C \uBAA8\uC158\uC744
-    \uC7A1\uC544\uBD24\uC2B5\uB2C8\uB2E4."
+    \uC7A1\uC544\uBD24\uC2B5\uB2C8\uB2E4.\n\n2026\uB1445\uC6D41\uC77C~5\uC6D413\uC77C\uC81C\uC791\uD588\uC2B5\uB2C8\uB2E4"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
   m_sharedMaterial: {fileID: -6189990273065726676, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
@@ -15192,7 +15195,8 @@ MonoBehaviour:
   m_text: "\uD3EC\uD2B8\uD3F4\uB9AC\uC624 \uB0B4\uC6A9 \n\n\uACE0\uC591\uC774 \uCE90\uB9AD\uD130\uC774\uBA70,
     \uBAB8\uC774 \uC7AC\uBE60\uB974\uACE0 \uBE60\uB978 \uC6C0\uC9C1\uC784\uC73C\uB85C
     \uC0C1\uB300\uB97C \uC2E0\uC18D\uD558\uAC8C \uC81C\uC555\uD55C\uB2E4\uB294 \uC0DD\uAC01\uC73C\uB85C
-    \uBAA8\uC158\uC744 \uC7A1\uC544\uBD24\uC2B5\uB2C8\uB2E4."
+    \uBAA8\uC158\uC744 \uC7A1\uC544\uBD24\uC2B5\uB2C8\uB2E4.\n\n2026\uB1445\uC6D416\uC77C
+    ~ 6\uC6D415\uC77C \uC776\uAE4C\uC9C0 \uC81C\uC791\uC73C\uD588\uC2B5\uB2C8\uB2E4\n\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
   m_sharedMaterial: {fileID: -6189990273065726676, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
@@ -17683,7 +17687,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 247, y: 157}
+  m_AnchoredPosition: {x: 247, y: 190}
   m_SizeDelta: {x: 500, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1548599051
@@ -17710,7 +17714,8 @@ MonoBehaviour:
     \uB3D9\uC2DC\uC5D0 \uACF5\uACA9\uD558\uACE0, \uC0C1\uB300\uBC29\uC758 \uBE48\uD2C8\uC744
     \uB178\uB824 \uCD94\uAC00 \uACF5\uACA9\uC744 \uD558\uB294 \uBAA8\uC158\uC744
     \uC7A1\uC544\uBD24\uC2B5\uB2C8\uB2E4. \uACF5\uACA9\uD560 \uB54C\uB294 \uBB34\uAC8C\uAC10\uC774
-    \uB290\uAEF4\uC9C0\uB3C4\uB85D \uC791\uC5C5\uD588\uC2B5\uB2C8\uB2E4."
+    \uB290\uAEF4\uC9C0\uB3C4\uB85D \uC791\uC5C5\uD588\uC2B5\uB2C8\uB2E4.\n\n2026\uB1449\uC6D47\uC77C~11\uC6D410\uC77C\uC5D0
+    \uC81C\uC791\uD588\uC2B5\uB2C8"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
   m_sharedMaterial: {fileID: -6189990273065726676, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
@@ -18865,7 +18870,8 @@ MonoBehaviour:
     \uB9CC\uB4E4\uC5B4\uBD24\uC73C\uBA70, \uB9C8\uC9C0\uB9C9\uC5D0\uB294 \uCC0C\uB974\uB294
     \uAE30\uC220\uC744 \uB123\uC5C8\uC2B5\uB2C8\uB2E4. \uC9C0\uAE08 \uBCF4\uC2DC\uB294
     \uC7A5\uBA74\uC740 \uB300\uAC80\uC758 \uBB34\uAC8C \uC911\uC2EC\uC744 \uC774\uC6A9\uD574
-    \uACF5\uACA9\uD558\uB294 \uBAA8\uC2B5\uC785\uB2C8\uB2E4."
+    \uACF5\uACA9\uD558\uB294 \uBAA8\uC2B5\uC785\uB2C8\uB2E4.\n\n2026\uB14410\uC6D413\uC77C~10\uC6D431\uC77C\uC774\uC5D0
+    \uC81C\uC791\uC744 \uD588\uC2B5\uB2C8\uB2E4"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
   m_sharedMaterial: {fileID: -6189990273065726676, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
@@ -23635,7 +23641,7 @@ MonoBehaviour:
     \uBA40\uB9AC \uC788\uC744 \uB54C \uBE60\uB974\uAC8C \uC804\uC9C4\uD558\uBA70
     \uC8FC\uBA39\uC744 \uB0B4\uC9C0\uB974\uB294 \uAE30\uC220\uC744 \uB9CC\uB4E4\uC5B4\uBD24\uC2B5\uB2C8\uB2E4.
     \uC9C0\uAE08 \uBCF4\uC2DC\uB294 \uBAA8\uC2B5\uC740 \uC8FC\uBA39\uC744 \uCC0C\uB974\uB294
-    \uB3D9\uC791\uC785\uB2C8\uB2E4."
+    \uB3D9\uC791\uC785\uB2C8\uB2E4.\n\n2026\uB1446\uC6D42~6\uC6D416\uC77C\uC5D0 \uC81C\uC791\uD588\uC2B5\uB2C8"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
   m_sharedMaterial: {fileID: -6189990273065726676, guid: ee7c97a1fe0994f499fa580604826edb, type: 2}
